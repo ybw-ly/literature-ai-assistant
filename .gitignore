@@ -1,0 +1,17 @@
+# 凭据与本地数据
+*.env
+*cookies*
+*.kdbx
+*.db
+*.sqlite*
+*.log
+*.bak
+*.bak-*
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+Thumbs.db

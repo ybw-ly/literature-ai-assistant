@@ -1,0 +1,7 @@
+{
+  "_说明": "复制成 config.json 生效。不建这个文件也能用：会自动尝试本地 Lumina，再退到 DeepSeek。",
+  "provider": "deepseek",
+  "base": "https://api.deepseek.com/v1",
+  "model": "deepseek-v4-flash",
+  "key_file": "<WORKSPACE>\\agentworkplace2\\skills\\epub-translate-batch\\scripts\\deepseek_key.py"
+}
